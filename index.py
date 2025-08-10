@@ -42,10 +42,10 @@ do some array indexing and slicing
 
 """
 #mini-dataset
-header = ["height","size","prize"]
-r1 =[29,34,100]
-r2 = [20,20,80]
-r3 = [10,4000,20000]
+header = ["height","size","prize","stock"]
+r1 =[29,34,100,1]
+r2 = [20,20,80,0]
+r3 = [10,4000,20000,0]
 data=[header,r1,r2,r3]
 data_set = np.array(data)
 print(data_set)
@@ -123,3 +123,5 @@ M = np.array([[1,9,4],[0,3,5]])
 #to get M transpose
 transpose_of_M = M.T
 print(f"{M}\n{transpose_of_M}")
+
+
